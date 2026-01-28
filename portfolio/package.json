@@ -1,0 +1,23 @@
+{
+  "name": "portfolio",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.4.2",
+    "@tailwindcss/vite": "^4.1.18",
+    "aos": "^2.3.4",
+    "astro": "^5.16.6",
+    "nodemailer": "^7.0.12",
+    "tailwindcss": "^4.1.18",
+    "typed.js": "^2.1.0"
+  },
+  "devDependencies": {
+    "@types/nodemailer": "^7.0.4"
+  }
+}

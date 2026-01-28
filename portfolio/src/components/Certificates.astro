@@ -1,0 +1,48 @@
+---
+import { Image } from "astro:assets";
+import certificateReact from '../assets/certificateReact.png';
+import certificateWeb from '../assets/certificateWeb.png';
+import certificateFirstStep from '../assets/certificateFirstStep.png';
+import catGif from '../assets/catCoding GIF.gif';
+import monkeyGif from '../assets/Programmer Coding GIF.gif';
+---
+
+<section class="mt-35 w-full flex flex-col justify-center text-white">
+    <div class="flex items-center justify-center gap-2 mb-8">
+        <svg 
+            width="55" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+            <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"></path>
+            <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
+        </svg>
+        <h2 class="text-4xl font-bold text-white">Certificates</h2>
+    </div>
+
+    <div class="flex items-center justify-center p-2 w-full">
+        <div class="grid lg:grid-cols-5 md:grid-cols-2 grid-cols-1 gap-5">
+            
+            <div class="col-span-1 md:col-span-3 lg:col-span-3 row-span-1 hover:drop-shadow-[0_0_18px_rgba(138,92,246,0.6)] transition duration-300 rounded-2xl">
+                <Image class="rounded-2xl h-full w-full" src={certificateReact} alt="React certificate" />
+            </div>
+
+            <div class="flex items-center justify-center col-span-1 md:col-span-2 lg:col-span-2 bg-[#ffffff1a] rounded-2xl hover:drop-shadow-[0_0_18px_rgba(138,92,246,0.6)] transition duration-300">
+                <Image class="h-full w-full rounded-2xl" src={catGif} alt="Cat GIF" />
+            </div>
+
+            <div class="flex items-center justify-center col-span-1 md:col-span-2 lg:col-span-2 bg-[#ffffff1a] rounded-2xl hover:drop-shadow-[0_0_18px_rgba(138,92,246,0.6)] transition duration-300">
+                <Image class="h-full w-full rounded-2xl" src={monkeyGif} alt="Monkey GIF" />
+            </div>
+
+            <div class="flex items-center justify-center col-span-1 md:col-span-3 lg:col-span-3 bg-[#ffffff1a] rounded-2xl hover:drop-shadow-[0_0_18px_rgba(138,92,246,0.6)] transition duration-300">
+                <Image class="h-full w-full rounded-2xl" src={certificateWeb} alt="Web certificate" />
+            </div>
+
+            <div class="flex items-center justify-center col-span-1 md:col-span-2 lg:col-span-4 auto-rows-auto bg-[#ffffff1a] rounded-2xl hover:drop-shadow-[0_0_18px_rgba(138,92,246,0.6)] transition duration-300">
+                <Image class="h-full w-full rounded-2xl" src={certificateFirstStep} alt="First Step certificate" />
+            </div>
+            <div class="flex items-center justify-center col-span-1 row-auto bg-[#ffffff1a] rounded-2xl hover:drop-shadow-[0_0_18px_rgba(138,92,246,0.6)] transition duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-workflow-icon lucide-workflow"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+            </div>
+
+        </div>
+    </div>
+</section>

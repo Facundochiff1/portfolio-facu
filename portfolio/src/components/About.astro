@@ -1,0 +1,74 @@
+---
+import { Image } from "astro:assets"
+import avatar from '../assets/avatar.webp'
+---
+
+<section class="mt-30 lg:mt-35 lg:flex-row flex flex-col items-center justify-center lg:px-0 px-6">
+  <article class="flex flex-col lg:items-start items-center justify-center order-last gap-4 w-full md:w-7/12 max-w-170 lg:w-full">
+    <h2 class="flex flex-col text-[26px] lg:text-5xl font-bold">
+      Hi everyone i'm
+      <span>
+        <span class="text-transparent bg-clip-text bg-linear-to-r from-pink-500 via-violet-500 to-sky-500">Facundo Martin Chifflet</span>
+        🚀
+      </span>
+    </h2>
+    <p class="text-md text-left font-extralight text-white/85 mt-1 lg:px-0 px-4">
+      I am an 18-year-old student living in Resistencia, Chaco, Argentina, with a strong passion for programming and problem-solving. Since the age of 15, I have been involved in software development. I enjoy web and mobile design, creating attractive and functional interfaces. I am currently studying Systems Engineering at UTN.
+    </p>
+    <div class="mt-2 flex justify-betwee items-center gap-2 lg:gap-16 p-3 rounded-lg border border-gray-500 text-sm font-light text-white/80 bg-gray-700/50">
+      <span class="lg:text-[14px] text-[12px]">Do you want to know more about me?</span>
+      <button id="openModal" class="font-semibold py-2 lg:px-4 px-2 rounded-lg bg-linear-to-r from-pink-500/85 via-violet-500/85 to-sky-500/85 duration-200 hover:opacity-80">Of course!</button>
+    </div>
+  </article>
+
+  <article class="flex items-center justify-center mt-4 lg:mt-0">
+    <Image class="w-70 h-70" src={avatar} alt="About image"/>
+  </article>
+
+  <div id="aboutModal" class="z-50 fixed inset-0 hidden flex items-center justify-center bg-black/50 opacity-0 transition-opacity duration-300">
+    <div class="border bg-white dark:bg-gray-900 rounded-2xl shadow-2xl max-w-lg p-6 lg:h-110 h-120 lg:w-full w-90 relative flex flex-col gap-4">
+        <section class="absolute left-4 top-5 -translate-y-1/2 flex gap-2">
+            <div class="h-3.5 w-3.5 rounded-full bg-red-500"></div>
+            <div class="h-3.5 w-3.5 rounded-full bg-yellow-400"></div>
+            <div class="h-3.5 w-3.5 rounded-full bg-green-700"></div>
+        </section>
+        <button id="closeModal" class="absolute top-2 right-4 text-gray-500 hover:text-gray-800 dark:hover:text-white text-2xl font-bold">&times;</button>
+        <h2 class="text-xl lg:text-2xl font-bold text-sky-500 mt-6">More about me</h2>
+        <p class="text-gray-700 dark:text-gray-300 text-sm">
+            I started programming in <strong>JavaScript</strong> at 15 and took courses at <strong>Informatorio</strong>, a program endorsed by <strong>UTN</strong> and <strong>Globant</strong> in Chaco. I specialized in <strong>React</strong>. My friends call me <strong>Chifflet</strong>, and I love programming, especially building web and mobile projects. I am proactive and always look to provide effective solutions.
+        </p>
+        <p class="text-gray-700 dark:text-gray-300">
+            I’m also passionate about music: I’ve been studying guitar since I was 8, and I enjoy playing and learning new songs. In my free time, I like playing video games. I’m very <strong>curious</strong> and <strong>self-taught</strong>, always looking to learn new things and improve my skills.
+        </p>
+    </div>
+  </div>
+</section>
+
+<script>
+const openBtn = document.getElementById('openModal')
+const aboutModal = document.getElementById('aboutModal')
+const closeBtn = document.getElementById('closeModal')
+
+const openModal = () => {
+  aboutModal?.classList.remove('hidden')
+  setTimeout(() => {
+    aboutModal?.classList.remove('opacity-0')
+    aboutModal?.classList.add('opacity-100')
+  }, 10)
+}
+
+const closeModal = () => {
+  aboutModal?.classList.remove('opacity-100')
+  aboutModal?.classList.add('opacity-0')
+  setTimeout(() => {
+    aboutModal?.classList.add('hidden')
+  }, 300)
+}
+
+openBtn?.addEventListener('click', openModal)
+closeBtn?.addEventListener('click', closeModal)
+
+aboutModal?.addEventListener('click', (e) => {
+  if (e.target === aboutModal) closeModal()
+})
+</script>

@@ -1,0 +1,77 @@
+<nav
+  id="navbar"
+  class="fixed top-0 left-0 right-0 w-full z-50 h-16 flex items-center text-white"
+>
+  <div class="mx-auto max-w-5xl w-full flex items-center justify-between px-4 relative">
+
+    <a href="#home" class="hidden lg:flex items-center">
+      <svg
+        width="45"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"></path>
+        <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path>
+      </svg>
+    </a>
+
+    <ul
+      class="hidden lg:flex items-center gap-8 font-semibold absolute left-1/2 -translate-x-1/2"
+    >
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+
+    <div class="flex items-center gap-4">
+      <a
+        href="#contact"
+        class="hidden lg:inline-block bg-white px-6 py-2 rounded-full text-black font-semibold"
+      >
+        Contact me
+      </a>
+
+      <button id="menu-btn" class="lg:hidden text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <div
+    id="mobile-menu"
+    class="lg:hidden absolute top-16 left-0 w-full overflow-hidden max-h-0 transition-all duration-400 ease-in-out bg-black/80"
+  >
+    <ul class="flex flex-col gap-6 text-white text-[15px] px-6 py-6">
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li>
+        <a
+          href="#contact"
+          class="inline-block bg-white px-6 py-2 rounded-full text-black font-semibold"
+        >
+          Contact me
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<script>
+  const btnMenu = document.getElementById('menu-btn')
+  const mobileMenu = document.getElementById('mobile-menu')
+  
+  btnMenu?.addEventListener('click', () => {
+    mobileMenu?.classList.toggle('max-h-0')
+    mobileMenu?.classList.toggle('max-h-96')
+  })
+</script>
