@@ -10,10 +10,12 @@
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",
+    "@astrojs/vercel": "^9.0.4",
     "@tailwindcss/vite": "^4.1.18",
     "aos": "^2.3.4",
     "astro": "^5.16.6",
     "nodemailer": "^7.0.12",
+    "sharp": "^0.34.5",
     "tailwindcss": "^4.1.18",
     "typed.js": "^2.1.0"
   },
